@@ -1,1 +1,1 @@
-Test footer
+_This footer displays at the bottom of every page._
